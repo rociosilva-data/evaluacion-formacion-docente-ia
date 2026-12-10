@@ -1,0 +1,22 @@
+﻿dimension,cohorte,Nada de acuerdo,Poco de acuerdo,De acuerdo,Totalmente de acuerdo,n
+campus,1,5.0,17.86,30.71,46.43,140
+campus,2,5.0,6.0,39.0,50.0,100
+campus,3,5.0,12.5,45.0,37.5,120
+consignas,1,5.0,9.29,37.86,47.86,140
+consignas,2,3.0,11.0,23.0,63.0,100
+consignas,3,2.5,7.5,43.33,46.67,120
+contenidos,1,7.14,6.43,42.86,43.57,140
+contenidos,2,6.0,9.0,34.0,51.0,100
+contenidos,3,3.33,10.0,37.5,49.17,120
+modalidad_virtual,1,2.14,12.14,38.57,47.14,140
+modalidad_virtual,2,5.0,8.0,39.0,48.0,100
+modalidad_virtual,3,4.17,10.0,32.5,53.33,120
+organizacion,1,4.29,12.86,33.57,49.29,140
+organizacion,2,6.0,14.0,40.0,40.0,100
+organizacion,3,0.83,10.83,27.5,60.83,120
+recomendacion,1,5.71,7.86,36.43,50.0,140
+recomendacion,2,7.0,16.0,30.0,47.0,100
+recomendacion,3,5.0,12.5,34.17,48.33,120
+reflexion,1,9.29,12.86,43.57,34.29,140
+reflexion,2,8.0,17.0,31.0,44.0,100
+reflexion,3,11.67,15.0,40.83,32.5,120

@@ -1,0 +1,746 @@
+﻿id_respuesta,nivel
+C1_0001,Educación Técnica
+C1_0001,Educación Especial
+C1_0002,Educación Inicial
+C1_0002,Educación de Jóvenes y Adultos/as
+C1_0003,Educación de Jóvenes y Adultos/as
+C1_0003,Educación Secundaria
+C1_0003,Educación Especial
+C1_0004,Educación Primaria
+C1_0004,Educación de Jóvenes y Adultos/as
+C1_0004,Educación Secundaria
+C1_0005,Educación Técnica
+C1_0005,Educación Especial
+C1_0005,Educación Primaria
+C1_0006,Educación de Jóvenes y Adultos/as
+C1_0006,Educación Técnica
+C1_0007,Educación Primaria
+C1_0007,Educación Superior
+C1_0008,Educación Primaria
+C1_0009,Educación Técnica
+C1_0009,Educación Secundaria
+C1_0009,Educación Inicial
+C1_0010,Educación Inicial
+C1_0010,Educación de Jóvenes y Adultos/as
+C1_0011,Educación Superior
+C1_0011,Educación Secundaria
+C1_0012,Educación Superior
+C1_0012,Educación Secundaria
+C1_0012,Educación Primaria
+C1_0013,Educación Inicial
+C1_0013,Educación Superior
+C1_0014,Educación Secundaria
+C1_0015,Educación Inicial
+C1_0015,Educación Especial
+C1_0016,Educación Superior
+C1_0016,Educación Especial
+C1_0016,Educación Inicial
+C1_0017,Educación Primaria
+C1_0017,Educación Secundaria
+C1_0018,Educación Superior
+C1_0018,Educación Especial
+C1_0019,Educación Especial
+C1_0020,Educación Inicial
+C1_0021,Educación Inicial
+C1_0021,Educación Especial
+C1_0021,Educación Técnica
+C1_0022,Educación Superior
+C1_0022,Educación Secundaria
+C1_0022,Educación de Jóvenes y Adultos/as
+C1_0023,Educación Superior
+C1_0023,Educación Especial
+C1_0023,Educación Inicial
+C1_0024,Educación Primaria
+C1_0024,Educación Superior
+C1_0024,Educación Inicial
+C1_0025,Educación de Jóvenes y Adultos/as
+C1_0025,Educación Superior
+C1_0025,Educación Secundaria
+C1_0026,Educación Especial
+C1_0027,Educación Especial
+C1_0027,Educación Superior
+C1_0027,Educación Secundaria
+C1_0028,Educación Secundaria
+C1_0029,Educación Superior
+C1_0030,Educación Secundaria
+C1_0030,Educación Primaria
+C1_0030,Educación Inicial
+C1_0031,Educación Secundaria
+C1_0031,Educación Inicial
+C1_0032,Educación Inicial
+C1_0032,Educación Secundaria
+C1_0032,Educación de Jóvenes y Adultos/as
+C1_0033,Educación Especial
+C1_0033,Educación Inicial
+C1_0034,Educación Secundaria
+C1_0035,Educación Técnica
+C1_0036,Educación Primaria
+C1_0037,Educación Especial
+C1_0037,Educación Secundaria
+C1_0037,Educación Inicial
+C1_0038,Educación Secundaria
+C1_0038,Educación Especial
+C1_0039,Educación Inicial
+C1_0040,Educación Secundaria
+C1_0040,Educación Inicial
+C1_0041,Educación Superior
+C1_0041,Educación Secundaria
+C1_0042,Educación Superior
+C1_0042,Educación Especial
+C1_0043,Educación Primaria
+C1_0044,Educación de Jóvenes y Adultos/as
+C1_0044,Educación Técnica
+C1_0045,Educación Superior
+C1_0045,Educación Técnica
+C1_0045,Educación Inicial
+C1_0046,Educación Primaria
+C1_0046,Educación Secundaria
+C1_0047,Educación Técnica
+C1_0048,Educación Primaria
+C1_0048,Educación de Jóvenes y Adultos/as
+C1_0048,Educación Especial
+C1_0049,Educación Secundaria
+C1_0050,Educación Técnica
+C1_0050,Educación Inicial
+C1_0051,Educación Secundaria
+C1_0051,Educación Primaria
+C1_0051,Educación Inicial
+C1_0052,Educación Primaria
+C1_0052,Educación Superior
+C1_0052,Educación Inicial
+C1_0053,Educación Superior
+C1_0054,Educación de Jóvenes y Adultos/as
+C1_0054,Educación Secundaria
+C1_0055,Educación Técnica
+C1_0056,Educación Técnica
+C1_0056,Educación de Jóvenes y Adultos/as
+C1_0057,Educación Superior
+C1_0057,Educación Inicial
+C1_0058,Educación Especial
+C1_0058,Educación Técnica
+C1_0059,Educación Inicial
+C1_0059,Educación Primaria
+C1_0060,Educación Primaria
+C1_0060,Educación Superior
+C1_0061,Educación Técnica
+C1_0062,Educación Técnica
+C1_0063,Educación Técnica
+C1_0063,Educación Secundaria
+C1_0063,Educación Inicial
+C1_0064,Educación Superior
+C1_0065,Educación Secundaria
+C1_0065,Educación de Jóvenes y Adultos/as
+C1_0066,Educación de Jóvenes y Adultos/as
+C1_0067,Educación Superior
+C1_0067,Educación de Jóvenes y Adultos/as
+C1_0068,Educación Inicial
+C1_0068,Educación Técnica
+C1_0069,Educación Técnica
+C1_0069,Educación Inicial
+C1_0070,Educación Inicial
+C1_0070,Educación Especial
+C1_0070,Educación Superior
+C1_0071,Educación Inicial
+C1_0072,Educación Superior
+C1_0072,Educación Primaria
+C1_0072,Educación Secundaria
+C1_0073,Educación Técnica
+C1_0073,Educación Inicial
+C1_0073,Educación Superior
+C1_0074,Educación Primaria
+C1_0075,Educación Inicial
+C1_0075,Educación Primaria
+C1_0075,Educación de Jóvenes y Adultos/as
+C1_0076,Educación Primaria
+C1_0076,Educación Especial
+C1_0076,Educación Superior
+C1_0077,Educación Especial
+C1_0077,Educación Superior
+C1_0078,Educación de Jóvenes y Adultos/as
+C1_0078,Educación Inicial
+C1_0079,Educación Primaria
+C1_0079,Educación Inicial
+C1_0080,Educación de Jóvenes y Adultos/as
+C1_0080,Educación Inicial
+C1_0081,Educación Secundaria
+C1_0082,Educación de Jóvenes y Adultos/as
+C1_0083,Educación Primaria
+C1_0084,Educación Inicial
+C1_0084,Educación Secundaria
+C1_0085,Educación de Jóvenes y Adultos/as
+C1_0085,Educación Secundaria
+C1_0085,Educación Primaria
+C1_0086,Educación Inicial
+C1_0086,Educación Superior
+C1_0086,Educación Técnica
+C1_0087,Educación Técnica
+C1_0088,Educación Secundaria
+C1_0089,Educación Secundaria
+C1_0089,Educación Inicial
+C1_0089,Educación Superior
+C1_0090,Educación Inicial
+C1_0090,Educación Técnica
+C1_0091,Educación Especial
+C1_0092,Educación Técnica
+C1_0092,Educación Superior
+C1_0092,Educación Especial
+C1_0093,Educación Inicial
+C1_0093,Educación Primaria
+C1_0094,Educación Especial
+C1_0095,Educación de Jóvenes y Adultos/as
+C1_0096,Educación Inicial
+C1_0096,Educación Secundaria
+C1_0096,Educación Primaria
+C1_0097,Educación Secundaria
+C1_0097,Educación Superior
+C1_0097,Educación de Jóvenes y Adultos/as
+C1_0098,Educación Técnica
+C1_0099,Educación Secundaria
+C1_0099,Educación Especial
+C1_0099,Educación Técnica
+C1_0100,Educación Superior
+C1_0100,Educación de Jóvenes y Adultos/as
+C1_0100,Educación Primaria
+C1_0101,Educación Superior
+C1_0102,Educación Especial
+C1_0102,Educación Primaria
+C1_0103,Educación Superior
+C1_0103,Educación Técnica
+C1_0103,Educación Secundaria
+C1_0104,Educación Secundaria
+C1_0105,Educación Inicial
+C1_0106,Educación Inicial
+C1_0107,Educación de Jóvenes y Adultos/as
+C1_0108,Educación Inicial
+C1_0108,Educación de Jóvenes y Adultos/as
+C1_0109,Educación de Jóvenes y Adultos/as
+C1_0109,Educación Primaria
+C1_0109,Educación Superior
+C1_0110,Educación Primaria
+C1_0110,Educación de Jóvenes y Adultos/as
+C1_0110,Educación Especial
+C1_0111,Educación Especial
+C1_0111,Educación Superior
+C1_0112,Educación Superior
+C1_0112,Educación Técnica
+C1_0113,Educación Primaria
+C1_0113,Educación Inicial
+C1_0113,Educación Secundaria
+C1_0114,Educación Técnica
+C1_0115,Educación Especial
+C1_0115,Educación Primaria
+C1_0115,Educación Superior
+C1_0116,Educación Inicial
+C1_0116,Educación Superior
+C1_0116,Educación Primaria
+C1_0117,Educación de Jóvenes y Adultos/as
+C1_0117,Educación Superior
+C1_0117,Educación Técnica
+C1_0118,Educación de Jóvenes y Adultos/as
+C1_0118,Educación Superior
+C1_0119,Educación Superior
+C1_0120,Educación Especial
+C1_0120,Educación Inicial
+C1_0121,Educación Superior
+C1_0121,Educación Técnica
+C1_0121,Educación de Jóvenes y Adultos/as
+C1_0122,Educación Técnica
+C1_0122,Educación Inicial
+C1_0122,Educación de Jóvenes y Adultos/as
+C1_0123,Educación Especial
+C1_0124,Educación Primaria
+C1_0125,Educación Técnica
+C1_0126,Educación de Jóvenes y Adultos/as
+C1_0126,Educación Primaria
+C1_0127,Educación Inicial
+C1_0128,Educación Superior
+C1_0128,Educación Inicial
+C1_0128,Educación Especial
+C1_0129,Educación Especial
+C1_0129,Educación Inicial
+C1_0130,Educación Primaria
+C1_0130,Educación Superior
+C1_0130,Educación Inicial
+C1_0131,Educación Secundaria
+C1_0132,Educación Superior
+C1_0133,Educación Primaria
+C1_0133,Educación Superior
+C1_0133,Educación Técnica
+C1_0134,Educación Primaria
+C1_0134,Educación Técnica
+C1_0135,Educación Secundaria
+C1_0135,Educación Técnica
+C1_0135,Educación Primaria
+C1_0136,Educación Técnica
+C1_0136,Educación Especial
+C1_0136,Educación de Jóvenes y Adultos/as
+C1_0137,Educación Inicial
+C1_0138,Educación Primaria
+C1_0138,Educación Superior
+C1_0138,Educación Técnica
+C1_0139,Educación Especial
+C1_0139,Educación Inicial
+C1_0139,Educación Primaria
+C1_0140,Educación de Jóvenes y Adultos/as
+C1_0140,Educación Especial
+C1_0140,Educación Técnica
+C2_0001,Educación de Jóvenes y Adultos/as
+C2_0001,Educación Técnica
+C2_0002,Educación Superior
+C2_0002,Educación Secundaria
+C2_0002,Educación Técnica
+C2_0003,Educación Primaria
+C2_0003,Educación Técnica
+C2_0004,Educación de Jóvenes y Adultos/as
+C2_0005,Educación Secundaria
+C2_0006,Educación Inicial
+C2_0007,Educación de Jóvenes y Adultos/as
+C2_0007,Educación Especial
+C2_0008,Educación de Jóvenes y Adultos/as
+C2_0009,Educación Superior
+C2_0009,Educación de Jóvenes y Adultos/as
+C2_0009,Educación Primaria
+C2_0010,Educación Secundaria
+C2_0010,Educación Especial
+C2_0010,Educación Técnica
+C2_0011,Educación Superior
+C2_0012,Educación Superior
+C2_0012,Educación Especial
+C2_0013,Educación Especial
+C2_0013,Educación Superior
+C2_0013,Educación Primaria
+C2_0014,Educación de Jóvenes y Adultos/as
+C2_0014,Educación Secundaria
+C2_0014,Educación Especial
+C2_0015,Educación Primaria
+C2_0015,Educación de Jóvenes y Adultos/as
+C2_0016,Educación Técnica
+C2_0016,Educación de Jóvenes y Adultos/as
+C2_0016,Educación Superior
+C2_0017,Educación Especial
+C2_0018,Educación Especial
+C2_0019,Educación Superior
+C2_0019,Educación Técnica
+C2_0020,Educación de Jóvenes y Adultos/as
+C2_0020,Educación Técnica
+C2_0021,Educación Inicial
+C2_0022,Educación Primaria
+C2_0022,Educación Secundaria
+C2_0023,Educación Técnica
+C2_0023,Educación Inicial
+C2_0023,Educación de Jóvenes y Adultos/as
+C2_0024,Educación Primaria
+C2_0025,Educación Superior
+C2_0026,Educación Inicial
+C2_0026,Educación Especial
+C2_0026,Educación Técnica
+C2_0027,Educación de Jóvenes y Adultos/as
+C2_0027,Educación Primaria
+C2_0027,Educación Secundaria
+C2_0028,Educación Superior
+C2_0028,Educación de Jóvenes y Adultos/as
+C2_0028,Educación Técnica
+C2_0029,Educación Superior
+C2_0029,Educación Primaria
+C2_0029,Educación Especial
+C2_0030,Educación Especial
+C2_0030,Educación Inicial
+C2_0031,Educación Primaria
+C2_0031,Educación Superior
+C2_0031,Educación Técnica
+C2_0032,Educación Inicial
+C2_0033,Educación de Jóvenes y Adultos/as
+C2_0034,Educación de Jóvenes y Adultos/as
+C2_0034,Educación Especial
+C2_0035,Educación de Jóvenes y Adultos/as
+C2_0036,Educación Técnica
+C2_0037,Educación Secundaria
+C2_0038,Educación Superior
+C2_0038,Educación Especial
+C2_0038,Educación de Jóvenes y Adultos/as
+C2_0039,Educación Primaria
+C2_0039,Educación Inicial
+C2_0039,Educación de Jóvenes y Adultos/as
+C2_0040,Educación Secundaria
+C2_0040,Educación Inicial
+C2_0040,Educación Técnica
+C2_0041,Educación Especial
+C2_0042,Educación Especial
+C2_0042,Educación Superior
+C2_0042,Educación de Jóvenes y Adultos/as
+C2_0043,Educación Técnica
+C2_0043,Educación de Jóvenes y Adultos/as
+C2_0043,Educación Especial
+C2_0044,Educación Inicial
+C2_0045,Educación de Jóvenes y Adultos/as
+C2_0046,Educación Superior
+C2_0046,Educación Inicial
+C2_0047,Educación Superior
+C2_0048,Educación de Jóvenes y Adultos/as
+C2_0048,Educación Inicial
+C2_0048,Educación Técnica
+C2_0049,Educación Especial
+C2_0049,Educación Técnica
+C2_0050,Educación Especial
+C2_0050,Educación Superior
+C2_0050,Educación Secundaria
+C2_0051,Educación Secundaria
+C2_0051,Educación Primaria
+C2_0051,Educación Técnica
+C2_0052,Educación Especial
+C2_0052,Educación de Jóvenes y Adultos/as
+C2_0053,Educación Superior
+C2_0054,Educación Técnica
+C2_0055,Educación Inicial
+C2_0055,Educación Primaria
+C2_0056,Educación Primaria
+C2_0056,Educación Especial
+C2_0057,Educación Técnica
+C2_0057,Educación Secundaria
+C2_0058,Educación de Jóvenes y Adultos/as
+C2_0058,Educación Especial
+C2_0058,Educación Técnica
+C2_0059,Educación Técnica
+C2_0059,Educación Secundaria
+C2_0060,Educación Especial
+C2_0060,Educación de Jóvenes y Adultos/as
+C2_0061,Educación Superior
+C2_0061,Educación Especial
+C2_0061,Educación Primaria
+C2_0062,Educación Especial
+C2_0062,Educación Técnica
+C2_0063,Educación Secundaria
+C2_0063,Educación Inicial
+C2_0064,Educación Especial
+C2_0065,Educación Inicial
+C2_0066,Educación Secundaria
+C2_0066,Educación Primaria
+C2_0067,Educación Especial
+C2_0068,Educación Especial
+C2_0068,Educación Secundaria
+C2_0068,Educación Inicial
+C2_0069,Educación Especial
+C2_0070,Educación Técnica
+C2_0071,Educación Secundaria
+C2_0071,Educación Especial
+C2_0072,Educación Especial
+C2_0072,Educación de Jóvenes y Adultos/as
+C2_0072,Educación Secundaria
+C2_0073,Educación Secundaria
+C2_0074,Educación Secundaria
+C2_0075,Educación Secundaria
+C2_0076,Educación de Jóvenes y Adultos/as
+C2_0077,Educación Técnica
+C2_0077,Educación Superior
+C2_0077,Educación Primaria
+C2_0078,Educación Superior
+C2_0078,Educación Primaria
+C2_0079,Educación Inicial
+C2_0080,Educación Secundaria
+C2_0080,Educación Primaria
+C2_0081,Educación de Jóvenes y Adultos/as
+C2_0081,Educación Técnica
+C2_0082,Educación Especial
+C2_0082,Educación Secundaria
+C2_0083,Educación Especial
+C2_0083,Educación de Jóvenes y Adultos/as
+C2_0083,Educación Secundaria
+C2_0084,Educación Técnica
+C2_0084,Educación Inicial
+C2_0084,Educación Superior
+C2_0085,Educación Inicial
+C2_0085,Educación Secundaria
+C2_0086,Educación Inicial
+C2_0086,Educación Superior
+C2_0086,Educación Especial
+C2_0087,Educación de Jóvenes y Adultos/as
+C2_0087,Educación Técnica
+C2_0088,Educación Primaria
+C2_0088,Educación Especial
+C2_0088,Educación Superior
+C2_0089,Educación Primaria
+C2_0089,Educación Secundaria
+C2_0089,Educación Superior
+C2_0090,Educación Superior
+C2_0090,Educación Especial
+C2_0090,Educación Inicial
+C2_0091,Educación Especial
+C2_0091,Educación Superior
+C2_0091,Educación Técnica
+C2_0092,Educación Inicial
+C2_0092,Educación Especial
+C2_0092,Educación Primaria
+C2_0093,Educación de Jóvenes y Adultos/as
+C2_0094,Educación Primaria
+C2_0094,Educación Secundaria
+C2_0095,Educación de Jóvenes y Adultos/as
+C2_0095,Educación Superior
+C2_0095,Educación Especial
+C2_0096,Educación Especial
+C2_0096,Educación Técnica
+C2_0097,Educación Superior
+C2_0097,Educación Técnica
+C2_0097,Educación Primaria
+C2_0098,Educación Especial
+C2_0099,Educación Superior
+C2_0100,Educación Secundaria
+C2_0100,Educación Especial
+C3_0001,Educación Inicial
+C3_0001,Educación Secundaria
+C3_0001,Educación de Jóvenes y Adultos/as
+C3_0002,Educación Inicial
+C3_0002,Educación Superior
+C3_0002,Educación Especial
+C3_0003,Educación Técnica
+C3_0003,Educación Secundaria
+C3_0003,Educación Superior
+C3_0004,Educación de Jóvenes y Adultos/as
+C3_0004,Educación Especial
+C3_0005,Educación de Jóvenes y Adultos/as
+C3_0005,Educación Secundaria
+C3_0005,Educación Primaria
+C3_0006,Educación Especial
+C3_0006,Educación Técnica
+C3_0006,Educación Inicial
+C3_0007,Educación Secundaria
+C3_0007,Educación Inicial
+C3_0007,Educación Superior
+C3_0008,Educación Inicial
+C3_0009,Educación Especial
+C3_0010,Educación Secundaria
+C3_0011,Educación Primaria
+C3_0012,Educación Técnica
+C3_0013,Educación Inicial
+C3_0014,Educación de Jóvenes y Adultos/as
+C3_0015,Educación de Jóvenes y Adultos/as
+C3_0015,Educación Secundaria
+C3_0015,Educación Técnica
+C3_0016,Educación Especial
+C3_0016,Educación Superior
+C3_0017,Educación Superior
+C3_0018,Educación Inicial
+C3_0018,Educación Técnica
+C3_0018,Educación Secundaria
+C3_0019,Educación Primaria
+C3_0019,Educación Especial
+C3_0019,Educación Secundaria
+C3_0020,Educación Superior
+C3_0020,Educación Secundaria
+C3_0021,Educación Superior
+C3_0021,Educación Especial
+C3_0021,Educación Inicial
+C3_0022,Educación de Jóvenes y Adultos/as
+C3_0022,Educación Inicial
+C3_0023,Educación Secundaria
+C3_0024,Educación de Jóvenes y Adultos/as
+C3_0024,Educación Técnica
+C3_0024,Educación Superior
+C3_0025,Educación Inicial
+C3_0025,Educación Superior
+C3_0025,Educación Técnica
+C3_0026,Educación Especial
+C3_0026,Educación de Jóvenes y Adultos/as
+C3_0026,Educación Secundaria
+C3_0027,Educación Primaria
+C3_0028,Educación Técnica
+C3_0029,Educación Primaria
+C3_0029,Educación Especial
+C3_0029,Educación Inicial
+C3_0030,Educación Secundaria
+C3_0030,Educación Primaria
+C3_0030,Educación de Jóvenes y Adultos/as
+C3_0031,Educación Especial
+C3_0032,Educación Superior
+C3_0032,Educación Inicial
+C3_0033,Educación Primaria
+C3_0033,Educación Superior
+C3_0033,Educación de Jóvenes y Adultos/as
+C3_0034,Educación Secundaria
+C3_0034,Educación Superior
+C3_0035,Educación Especial
+C3_0035,Educación Inicial
+C3_0036,Educación Inicial
+C3_0036,Educación Técnica
+C3_0037,Educación de Jóvenes y Adultos/as
+C3_0037,Educación Superior
+C3_0038,Educación Inicial
+C3_0038,Educación Superior
+C3_0038,Educación Secundaria
+C3_0039,Educación Superior
+C3_0039,Educación Secundaria
+C3_0040,Educación Especial
+C3_0040,Educación de Jóvenes y Adultos/as
+C3_0040,Educación Primaria
+C3_0041,Educación Secundaria
+C3_0042,Educación Técnica
+C3_0042,Educación Especial
+C3_0043,Educación Superior
+C3_0043,Educación Técnica
+C3_0043,Educación Primaria
+C3_0044,Educación Secundaria
+C3_0044,Educación Inicial
+C3_0045,Educación Secundaria
+C3_0045,Educación Especial
+C3_0045,Educación Inicial
+C3_0046,Educación de Jóvenes y Adultos/as
+C3_0046,Educación Primaria
+C3_0046,Educación Secundaria
+C3_0047,Educación Secundaria
+C3_0047,Educación de Jóvenes y Adultos/as
+C3_0047,Educación Especial
+C3_0048,Educación Especial
+C3_0048,Educación Secundaria
+C3_0049,Educación Especial
+C3_0049,Educación Secundaria
+C3_0050,Educación Primaria
+C3_0051,Educación Primaria
+C3_0051,Educación Especial
+C3_0052,Educación Superior
+C3_0052,Educación Secundaria
+C3_0053,Educación Técnica
+C3_0053,Educación Secundaria
+C3_0054,Educación Superior
+C3_0054,Educación de Jóvenes y Adultos/as
+C3_0054,Educación Secundaria
+C3_0055,Educación Primaria
+C3_0056,Educación Superior
+C3_0057,Educación de Jóvenes y Adultos/as
+C3_0058,Educación Superior
+C3_0058,Educación de Jóvenes y Adultos/as
+C3_0058,Educación Especial
+C3_0059,Educación Técnica
+C3_0059,Educación Especial
+C3_0059,Educación Inicial
+C3_0060,Educación Inicial
+C3_0060,Educación Secundaria
+C3_0060,Educación de Jóvenes y Adultos/as
+C3_0061,Educación Primaria
+C3_0061,Educación Inicial
+C3_0061,Educación Técnica
+C3_0062,Educación Secundaria
+C3_0062,Educación Primaria
+C3_0062,Educación Superior
+C3_0063,Educación Primaria
+C3_0064,Educación de Jóvenes y Adultos/as
+C3_0064,Educación Secundaria
+C3_0064,Educación Especial
+C3_0065,Educación Primaria
+C3_0066,Educación Superior
+C3_0067,Educación Secundaria
+C3_0068,Educación Primaria
+C3_0069,Educación Inicial
+C3_0069,Educación Secundaria
+C3_0070,Educación Superior
+C3_0070,Educación Secundaria
+C3_0071,Educación Inicial
+C3_0071,Educación Superior
+C3_0072,Educación Inicial
+C3_0072,Educación Secundaria
+C3_0072,Educación Primaria
+C3_0073,Educación Inicial
+C3_0073,Educación Superior
+C3_0073,Educación Especial
+C3_0074,Educación Primaria
+C3_0074,Educación Técnica
+C3_0074,Educación Secundaria
+C3_0075,Educación Secundaria
+C3_0075,Educación Superior
+C3_0076,Educación Superior
+C3_0076,Educación Inicial
+C3_0076,Educación Especial
+C3_0077,Educación Técnica
+C3_0078,Educación Inicial
+C3_0078,Educación Secundaria
+C3_0078,Educación Especial
+C3_0079,Educación Primaria
+C3_0079,Educación Secundaria
+C3_0079,Educación Especial
+C3_0080,Educación Secundaria
+C3_0080,Educación de Jóvenes y Adultos/as
+C3_0081,Educación de Jóvenes y Adultos/as
+C3_0081,Educación Especial
+C3_0081,Educación Primaria
+C3_0082,Educación Secundaria
+C3_0082,Educación Especial
+C3_0083,Educación Especial
+C3_0083,Educación Superior
+C3_0083,Educación Inicial
+C3_0084,Educación Primaria
+C3_0084,Educación Técnica
+C3_0084,Educación Secundaria
+C3_0085,Educación Primaria
+C3_0085,Educación Superior
+C3_0085,Educación Especial
+C3_0086,Educación Secundaria
+C3_0086,Educación Especial
+C3_0086,Educación Técnica
+C3_0087,Educación de Jóvenes y Adultos/as
+C3_0088,Educación de Jóvenes y Adultos/as
+C3_0088,Educación Primaria
+C3_0089,Educación Secundaria
+C3_0090,Educación de Jóvenes y Adultos/as
+C3_0090,Educación Técnica
+C3_0091,Educación de Jóvenes y Adultos/as
+C3_0091,Educación Especial
+C3_0091,Educación Superior
+C3_0092,Educación Técnica
+C3_0092,Educación Superior
+C3_0093,Educación Secundaria
+C3_0093,Educación Primaria
+C3_0094,Educación Superior
+C3_0094,Educación Especial
+C3_0094,Educación Primaria
+C3_0095,Educación Inicial
+C3_0096,Educación de Jóvenes y Adultos/as
+C3_0096,Educación Secundaria
+C3_0097,Educación Secundaria
+C3_0097,Educación Superior
+C3_0097,Educación de Jóvenes y Adultos/as
+C3_0098,Educación Secundaria
+C3_0098,Educación Superior
+C3_0098,Educación de Jóvenes y Adultos/as
+C3_0099,Educación de Jóvenes y Adultos/as
+C3_0100,Educación Secundaria
+C3_0100,Educación Técnica
+C3_0100,Educación de Jóvenes y Adultos/as
+C3_0101,Educación Técnica
+C3_0101,Educación Superior
+C3_0101,Educación Secundaria
+C3_0102,Educación Especial
+C3_0103,Educación Secundaria
+C3_0103,Educación Técnica
+C3_0103,Educación de Jóvenes y Adultos/as
+C3_0104,Educación Secundaria
+C3_0104,Educación Superior
+C3_0105,Educación Secundaria
+C3_0105,Educación Técnica
+C3_0105,Educación de Jóvenes y Adultos/as
+C3_0106,Educación Superior
+C3_0106,Educación Secundaria
+C3_0106,Educación Especial
+C3_0107,Educación de Jóvenes y Adultos/as
+C3_0107,Educación Especial
+C3_0107,Educación Primaria
+C3_0108,Educación Superior
+C3_0109,Educación Secundaria
+C3_0110,Educación Especial
+C3_0110,Educación de Jóvenes y Adultos/as
+C3_0111,Educación Secundaria
+C3_0112,Educación Secundaria
+C3_0112,Educación Técnica
+C3_0112,Educación Inicial
+C3_0113,Educación Primaria
+C3_0113,Educación Superior
+C3_0114,Educación Superior
+C3_0115,Educación Especial
+C3_0116,Educación Técnica
+C3_0116,Educación Inicial
+C3_0116,Educación Superior
+C3_0117,Educación Primaria
+C3_0118,Educación de Jóvenes y Adultos/as
+C3_0118,Educación Secundaria
+C3_0118,Educación Técnica
+C3_0119,Educación Superior
+C3_0120,Educación de Jóvenes y Adultos/as
+C3_0120,Educación Especial
+C3_0120,Educación Superior

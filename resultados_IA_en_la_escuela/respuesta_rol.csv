@@ -1,0 +1,730 @@
+﻿id_respuesta,rol
+C1_0001,Directivo/a
+C1_0001,Docente
+C1_0002,Docente
+C1_0002,Directivo/a
+C1_0002,Supervisor/a
+C1_0003,Supervisor/a
+C1_0003,Directivo/a
+C1_0004,Otro
+C1_0005,Directivo/a
+C1_0005,Supervisor/a
+C1_0006,Supervisor/a
+C1_0007,Otro
+C1_0008,Docente
+C1_0008,Referente TIC
+C1_0008,Otro
+C1_0009,Directivo/a
+C1_0010,Otro
+C1_0010,Directivo/a
+C1_0011,Otro
+C1_0011,Referente TIC
+C1_0012,Referente TIC
+C1_0013,Docente
+C1_0014,Referente TIC
+C1_0014,Otro
+C1_0015,Supervisor/a
+C1_0015,Otro
+C1_0016,Otro
+C1_0016,Directivo/a
+C1_0016,Supervisor/a
+C1_0017,Directivo/a
+C1_0017,Otro
+C1_0017,Referente TIC
+C1_0018,Docente
+C1_0018,Otro
+C1_0019,Supervisor/a
+C1_0019,Referente TIC
+C1_0019,Docente
+C1_0020,Docente
+C1_0021,Supervisor/a
+C1_0021,Referente TIC
+C1_0021,Otro
+C1_0022,Docente
+C1_0022,Referente TIC
+C1_0022,Otro
+C1_0023,Directivo/a
+C1_0023,Supervisor/a
+C1_0024,Docente
+C1_0024,Directivo/a
+C1_0024,Otro
+C1_0025,Otro
+C1_0025,Directivo/a
+C1_0025,Supervisor/a
+C1_0026,Supervisor/a
+C1_0026,Docente
+C1_0026,Referente TIC
+C1_0027,Referente TIC
+C1_0027,Otro
+C1_0027,Directivo/a
+C1_0028,Otro
+C1_0029,Directivo/a
+C1_0029,Referente TIC
+C1_0029,Otro
+C1_0030,Otro
+C1_0031,Otro
+C1_0032,Referente TIC
+C1_0032,Supervisor/a
+C1_0033,Otro
+C1_0033,Referente TIC
+C1_0034,Supervisor/a
+C1_0034,Otro
+C1_0034,Referente TIC
+C1_0035,Directivo/a
+C1_0035,Supervisor/a
+C1_0035,Otro
+C1_0036,Docente
+C1_0036,Referente TIC
+C1_0036,Directivo/a
+C1_0037,Otro
+C1_0038,Directivo/a
+C1_0038,Referente TIC
+C1_0038,Otro
+C1_0039,Docente
+C1_0039,Otro
+C1_0040,Directivo/a
+C1_0040,Referente TIC
+C1_0041,Docente
+C1_0041,Directivo/a
+C1_0042,Directivo/a
+C1_0042,Supervisor/a
+C1_0043,Docente
+C1_0043,Referente TIC
+C1_0043,Supervisor/a
+C1_0044,Directivo/a
+C1_0045,Directivo/a
+C1_0045,Referente TIC
+C1_0045,Docente
+C1_0046,Directivo/a
+C1_0047,Docente
+C1_0047,Referente TIC
+C1_0047,Directivo/a
+C1_0048,Supervisor/a
+C1_0049,Otro
+C1_0049,Supervisor/a
+C1_0050,Otro
+C1_0051,Docente
+C1_0051,Otro
+C1_0051,Referente TIC
+C1_0052,Directivo/a
+C1_0053,Directivo/a
+C1_0053,Docente
+C1_0053,Supervisor/a
+C1_0054,Directivo/a
+C1_0055,Docente
+C1_0055,Otro
+C1_0055,Referente TIC
+C1_0056,Docente
+C1_0057,Otro
+C1_0058,Docente
+C1_0058,Supervisor/a
+C1_0058,Referente TIC
+C1_0059,Otro
+C1_0059,Supervisor/a
+C1_0060,Otro
+C1_0060,Supervisor/a
+C1_0061,Supervisor/a
+C1_0062,Docente
+C1_0062,Directivo/a
+C1_0062,Otro
+C1_0063,Referente TIC
+C1_0063,Directivo/a
+C1_0063,Otro
+C1_0064,Supervisor/a
+C1_0064,Docente
+C1_0065,Docente
+C1_0066,Referente TIC
+C1_0066,Otro
+C1_0067,Otro
+C1_0068,Docente
+C1_0068,Referente TIC
+C1_0068,Supervisor/a
+C1_0069,Directivo/a
+C1_0069,Docente
+C1_0070,Otro
+C1_0070,Docente
+C1_0071,Supervisor/a
+C1_0072,Otro
+C1_0072,Docente
+C1_0072,Directivo/a
+C1_0073,Otro
+C1_0073,Directivo/a
+C1_0073,Docente
+C1_0074,Supervisor/a
+C1_0075,Docente
+C1_0075,Directivo/a
+C1_0076,Docente
+C1_0076,Referente TIC
+C1_0077,Directivo/a
+C1_0077,Supervisor/a
+C1_0078,Supervisor/a
+C1_0079,Otro
+C1_0080,Otro
+C1_0080,Docente
+C1_0081,Otro
+C1_0081,Referente TIC
+C1_0082,Supervisor/a
+C1_0083,Supervisor/a
+C1_0083,Referente TIC
+C1_0084,Referente TIC
+C1_0084,Directivo/a
+C1_0084,Docente
+C1_0085,Supervisor/a
+C1_0085,Otro
+C1_0086,Referente TIC
+C1_0087,Supervisor/a
+C1_0088,Directivo/a
+C1_0088,Supervisor/a
+C1_0088,Referente TIC
+C1_0089,Directivo/a
+C1_0090,Supervisor/a
+C1_0090,Directivo/a
+C1_0091,Referente TIC
+C1_0091,Directivo/a
+C1_0092,Referente TIC
+C1_0092,Directivo/a
+C1_0093,Otro
+C1_0094,Directivo/a
+C1_0094,Referente TIC
+C1_0094,Docente
+C1_0095,Otro
+C1_0095,Supervisor/a
+C1_0095,Docente
+C1_0096,Docente
+C1_0096,Supervisor/a
+C1_0096,Otro
+C1_0097,Referente TIC
+C1_0097,Supervisor/a
+C1_0097,Otro
+C1_0098,Supervisor/a
+C1_0098,Otro
+C1_0098,Directivo/a
+C1_0099,Docente
+C1_0099,Referente TIC
+C1_0100,Directivo/a
+C1_0101,Docente
+C1_0101,Directivo/a
+C1_0101,Supervisor/a
+C1_0102,Otro
+C1_0103,Directivo/a
+C1_0103,Referente TIC
+C1_0103,Docente
+C1_0104,Otro
+C1_0104,Supervisor/a
+C1_0105,Docente
+C1_0106,Directivo/a
+C1_0107,Supervisor/a
+C1_0108,Directivo/a
+C1_0108,Otro
+C1_0109,Docente
+C1_0110,Directivo/a
+C1_0111,Docente
+C1_0111,Supervisor/a
+C1_0112,Directivo/a
+C1_0113,Referente TIC
+C1_0113,Docente
+C1_0114,Docente
+C1_0114,Referente TIC
+C1_0115,Supervisor/a
+C1_0115,Referente TIC
+C1_0115,Directivo/a
+C1_0116,Docente
+C1_0117,Referente TIC
+C1_0118,Referente TIC
+C1_0119,Otro
+C1_0119,Referente TIC
+C1_0119,Directivo/a
+C1_0120,Otro
+C1_0120,Supervisor/a
+C1_0121,Supervisor/a
+C1_0121,Directivo/a
+C1_0121,Otro
+C1_0122,Directivo/a
+C1_0122,Otro
+C1_0122,Referente TIC
+C1_0123,Supervisor/a
+C1_0123,Referente TIC
+C1_0124,Otro
+C1_0124,Directivo/a
+C1_0124,Supervisor/a
+C1_0125,Directivo/a
+C1_0125,Referente TIC
+C1_0126,Supervisor/a
+C1_0126,Referente TIC
+C1_0126,Docente
+C1_0127,Referente TIC
+C1_0128,Referente TIC
+C1_0128,Docente
+C1_0128,Otro
+C1_0129,Supervisor/a
+C1_0129,Docente
+C1_0130,Docente
+C1_0130,Supervisor/a
+C1_0131,Directivo/a
+C1_0132,Directivo/a
+C1_0133,Docente
+C1_0133,Otro
+C1_0134,Otro
+C1_0134,Supervisor/a
+C1_0135,Otro
+C1_0135,Referente TIC
+C1_0135,Docente
+C1_0136,Referente TIC
+C1_0136,Otro
+C1_0137,Directivo/a
+C1_0137,Supervisor/a
+C1_0137,Docente
+C1_0138,Otro
+C1_0138,Docente
+C1_0139,Referente TIC
+C1_0139,Docente
+C1_0140,Docente
+C1_0140,Otro
+C2_0001,Directivo/a
+C2_0001,Referente TIC
+C2_0001,Docente
+C2_0002,Docente
+C2_0003,Directivo/a
+C2_0003,Supervisor/a
+C2_0004,Otro
+C2_0004,Directivo/a
+C2_0005,Referente TIC
+C2_0005,Directivo/a
+C2_0005,Supervisor/a
+C2_0006,Otro
+C2_0006,Referente TIC
+C2_0006,Supervisor/a
+C2_0007,Referente TIC
+C2_0008,Otro
+C2_0008,Docente
+C2_0009,Referente TIC
+C2_0010,Referente TIC
+C2_0010,Supervisor/a
+C2_0011,Referente TIC
+C2_0011,Docente
+C2_0011,Otro
+C2_0012,Supervisor/a
+C2_0012,Referente TIC
+C2_0012,Docente
+C2_0013,Supervisor/a
+C2_0013,Otro
+C2_0014,Directivo/a
+C2_0015,Referente TIC
+C2_0015,Otro
+C2_0015,Docente
+C2_0016,Docente
+C2_0016,Otro
+C2_0016,Supervisor/a
+C2_0017,Directivo/a
+C2_0017,Docente
+C2_0018,Otro
+C2_0018,Referente TIC
+C2_0019,Supervisor/a
+C2_0020,Directivo/a
+C2_0021,Otro
+C2_0022,Docente
+C2_0022,Referente TIC
+C2_0023,Otro
+C2_0023,Referente TIC
+C2_0024,Otro
+C2_0024,Docente
+C2_0024,Supervisor/a
+C2_0025,Directivo/a
+C2_0025,Supervisor/a
+C2_0026,Otro
+C2_0027,Referente TIC
+C2_0027,Otro
+C2_0028,Otro
+C2_0029,Referente TIC
+C2_0029,Docente
+C2_0029,Supervisor/a
+C2_0030,Docente
+C2_0030,Otro
+C2_0031,Directivo/a
+C2_0032,Docente
+C2_0033,Docente
+C2_0034,Docente
+C2_0035,Docente
+C2_0035,Referente TIC
+C2_0035,Otro
+C2_0036,Directivo/a
+C2_0036,Referente TIC
+C2_0036,Supervisor/a
+C2_0037,Otro
+C2_0037,Referente TIC
+C2_0037,Directivo/a
+C2_0038,Otro
+C2_0038,Directivo/a
+C2_0038,Referente TIC
+C2_0039,Docente
+C2_0039,Otro
+C2_0040,Docente
+C2_0040,Directivo/a
+C2_0041,Docente
+C2_0041,Referente TIC
+C2_0042,Supervisor/a
+C2_0042,Directivo/a
+C2_0042,Referente TIC
+C2_0043,Otro
+C2_0043,Directivo/a
+C2_0044,Otro
+C2_0044,Referente TIC
+C2_0044,Supervisor/a
+C2_0045,Supervisor/a
+C2_0046,Directivo/a
+C2_0047,Directivo/a
+C2_0047,Supervisor/a
+C2_0047,Otro
+C2_0048,Docente
+C2_0048,Otro
+C2_0048,Referente TIC
+C2_0049,Otro
+C2_0049,Supervisor/a
+C2_0050,Supervisor/a
+C2_0050,Docente
+C2_0050,Directivo/a
+C2_0051,Supervisor/a
+C2_0051,Docente
+C2_0052,Directivo/a
+C2_0052,Referente TIC
+C2_0053,Supervisor/a
+C2_0054,Directivo/a
+C2_0054,Docente
+C2_0054,Referente TIC
+C2_0055,Directivo/a
+C2_0055,Supervisor/a
+C2_0055,Referente TIC
+C2_0056,Supervisor/a
+C2_0056,Docente
+C2_0056,Otro
+C2_0057,Referente TIC
+C2_0057,Otro
+C2_0057,Directivo/a
+C2_0058,Docente
+C2_0058,Supervisor/a
+C2_0059,Supervisor/a
+C2_0059,Referente TIC
+C2_0059,Docente
+C2_0060,Otro
+C2_0060,Docente
+C2_0061,Supervisor/a
+C2_0062,Directivo/a
+C2_0063,Supervisor/a
+C2_0063,Referente TIC
+C2_0063,Directivo/a
+C2_0064,Docente
+C2_0065,Referente TIC
+C2_0065,Otro
+C2_0066,Otro
+C2_0066,Supervisor/a
+C2_0066,Referente TIC
+C2_0067,Docente
+C2_0068,Otro
+C2_0068,Docente
+C2_0069,Supervisor/a
+C2_0070,Otro
+C2_0070,Referente TIC
+C2_0070,Supervisor/a
+C2_0071,Otro
+C2_0071,Referente TIC
+C2_0071,Docente
+C2_0072,Otro
+C2_0072,Directivo/a
+C2_0072,Docente
+C2_0073,Supervisor/a
+C2_0073,Directivo/a
+C2_0073,Referente TIC
+C2_0074,Directivo/a
+C2_0074,Referente TIC
+C2_0075,Directivo/a
+C2_0075,Supervisor/a
+C2_0076,Otro
+C2_0076,Supervisor/a
+C2_0076,Directivo/a
+C2_0077,Referente TIC
+C2_0078,Supervisor/a
+C2_0078,Docente
+C2_0079,Docente
+C2_0080,Docente
+C2_0080,Supervisor/a
+C2_0080,Directivo/a
+C2_0081,Docente
+C2_0081,Referente TIC
+C2_0081,Directivo/a
+C2_0082,Referente TIC
+C2_0082,Docente
+C2_0082,Otro
+C2_0083,Docente
+C2_0083,Otro
+C2_0084,Directivo/a
+C2_0084,Otro
+C2_0084,Referente TIC
+C2_0085,Referente TIC
+C2_0086,Directivo/a
+C2_0086,Docente
+C2_0087,Supervisor/a
+C2_0088,Otro
+C2_0088,Directivo/a
+C2_0089,Otro
+C2_0089,Docente
+C2_0089,Referente TIC
+C2_0090,Otro
+C2_0091,Directivo/a
+C2_0091,Supervisor/a
+C2_0092,Otro
+C2_0092,Referente TIC
+C2_0093,Supervisor/a
+C2_0094,Referente TIC
+C2_0094,Supervisor/a
+C2_0095,Directivo/a
+C2_0096,Referente TIC
+C2_0096,Supervisor/a
+C2_0097,Docente
+C2_0097,Supervisor/a
+C2_0097,Directivo/a
+C2_0098,Docente
+C2_0099,Otro
+C2_0100,Referente TIC
+C2_0100,Supervisor/a
+C2_0100,Otro
+C3_0001,Otro
+C3_0001,Referente TIC
+C3_0001,Directivo/a
+C3_0002,Directivo/a
+C3_0002,Referente TIC
+C3_0002,Otro
+C3_0003,Otro
+C3_0004,Docente
+C3_0005,Directivo/a
+C3_0006,Referente TIC
+C3_0006,Directivo/a
+C3_0007,Otro
+C3_0007,Referente TIC
+C3_0008,Docente
+C3_0008,Directivo/a
+C3_0009,Referente TIC
+C3_0009,Directivo/a
+C3_0010,Supervisor/a
+C3_0010,Docente
+C3_0011,Referente TIC
+C3_0012,Referente TIC
+C3_0013,Docente
+C3_0013,Otro
+C3_0014,Supervisor/a
+C3_0014,Directivo/a
+C3_0014,Docente
+C3_0015,Referente TIC
+C3_0015,Docente
+C3_0015,Supervisor/a
+C3_0016,Referente TIC
+C3_0017,Referente TIC
+C3_0018,Referente TIC
+C3_0018,Otro
+C3_0019,Otro
+C3_0019,Supervisor/a
+C3_0019,Referente TIC
+C3_0020,Directivo/a
+C3_0021,Directivo/a
+C3_0021,Otro
+C3_0022,Otro
+C3_0022,Referente TIC
+C3_0023,Supervisor/a
+C3_0023,Directivo/a
+C3_0023,Docente
+C3_0024,Docente
+C3_0024,Directivo/a
+C3_0024,Referente TIC
+C3_0025,Docente
+C3_0025,Supervisor/a
+C3_0025,Referente TIC
+C3_0026,Docente
+C3_0026,Otro
+C3_0027,Referente TIC
+C3_0027,Directivo/a
+C3_0028,Referente TIC
+C3_0029,Directivo/a
+C3_0029,Docente
+C3_0030,Supervisor/a
+C3_0030,Docente
+C3_0030,Otro
+C3_0031,Directivo/a
+C3_0031,Supervisor/a
+C3_0032,Directivo/a
+C3_0032,Referente TIC
+C3_0033,Referente TIC
+C3_0034,Docente
+C3_0034,Supervisor/a
+C3_0034,Directivo/a
+C3_0035,Referente TIC
+C3_0035,Directivo/a
+C3_0035,Supervisor/a
+C3_0036,Otro
+C3_0037,Supervisor/a
+C3_0037,Directivo/a
+C3_0037,Otro
+C3_0038,Supervisor/a
+C3_0038,Docente
+C3_0039,Directivo/a
+C3_0040,Docente
+C3_0040,Referente TIC
+C3_0041,Referente TIC
+C3_0041,Directivo/a
+C3_0042,Otro
+C3_0042,Referente TIC
+C3_0042,Docente
+C3_0043,Otro
+C3_0043,Referente TIC
+C3_0043,Supervisor/a
+C3_0044,Referente TIC
+C3_0044,Otro
+C3_0044,Directivo/a
+C3_0045,Otro
+C3_0045,Docente
+C3_0045,Directivo/a
+C3_0046,Docente
+C3_0047,Otro
+C3_0047,Docente
+C3_0047,Supervisor/a
+C3_0048,Supervisor/a
+C3_0048,Directivo/a
+C3_0049,Directivo/a
+C3_0049,Referente TIC
+C3_0049,Otro
+C3_0050,Supervisor/a
+C3_0051,Directivo/a
+C3_0051,Docente
+C3_0051,Otro
+C3_0052,Docente
+C3_0052,Directivo/a
+C3_0053,Otro
+C3_0053,Directivo/a
+C3_0054,Otro
+C3_0054,Directivo/a
+C3_0055,Otro
+C3_0056,Supervisor/a
+C3_0056,Otro
+C3_0056,Docente
+C3_0057,Directivo/a
+C3_0057,Docente
+C3_0058,Supervisor/a
+C3_0058,Otro
+C3_0058,Referente TIC
+C3_0059,Directivo/a
+C3_0059,Otro
+C3_0059,Supervisor/a
+C3_0060,Otro
+C3_0060,Docente
+C3_0060,Supervisor/a
+C3_0061,Directivo/a
+C3_0061,Otro
+C3_0062,Directivo/a
+C3_0062,Docente
+C3_0063,Directivo/a
+C3_0063,Referente TIC
+C3_0063,Supervisor/a
+C3_0064,Otro
+C3_0064,Docente
+C3_0064,Supervisor/a
+C3_0065,Docente
+C3_0065,Supervisor/a
+C3_0065,Referente TIC
+C3_0066,Otro
+C3_0066,Directivo/a
+C3_0066,Referente TIC
+C3_0067,Otro
+C3_0067,Directivo/a
+C3_0068,Supervisor/a
+C3_0068,Otro
+C3_0069,Directivo/a
+C3_0069,Supervisor/a
+C3_0069,Otro
+C3_0070,Otro
+C3_0071,Supervisor/a
+C3_0072,Otro
+C3_0072,Docente
+C3_0073,Otro
+C3_0074,Directivo/a
+C3_0074,Referente TIC
+C3_0075,Otro
+C3_0076,Docente
+C3_0077,Supervisor/a
+C3_0077,Referente TIC
+C3_0077,Docente
+C3_0078,Directivo/a
+C3_0079,Referente TIC
+C3_0080,Otro
+C3_0080,Referente TIC
+C3_0080,Docente
+C3_0081,Referente TIC
+C3_0081,Supervisor/a
+C3_0081,Docente
+C3_0082,Supervisor/a
+C3_0082,Directivo/a
+C3_0083,Supervisor/a
+C3_0084,Referente TIC
+C3_0085,Supervisor/a
+C3_0086,Otro
+C3_0086,Directivo/a
+C3_0087,Docente
+C3_0087,Referente TIC
+C3_0087,Otro
+C3_0088,Directivo/a
+C3_0089,Otro
+C3_0089,Referente TIC
+C3_0090,Docente
+C3_0090,Directivo/a
+C3_0090,Supervisor/a
+C3_0091,Docente
+C3_0091,Referente TIC
+C3_0092,Docente
+C3_0092,Otro
+C3_0092,Referente TIC
+C3_0093,Otro
+C3_0093,Referente TIC
+C3_0094,Directivo/a
+C3_0095,Otro
+C3_0095,Docente
+C3_0095,Supervisor/a
+C3_0096,Otro
+C3_0097,Docente
+C3_0097,Otro
+C3_0098,Supervisor/a
+C3_0098,Referente TIC
+C3_0099,Otro
+C3_0099,Referente TIC
+C3_0100,Docente
+C3_0101,Otro
+C3_0102,Referente TIC
+C3_0102,Supervisor/a
+C3_0102,Otro
+C3_0103,Directivo/a
+C3_0104,Docente
+C3_0104,Otro
+C3_0104,Directivo/a
+C3_0105,Directivo/a
+C3_0105,Referente TIC
+C3_0106,Otro
+C3_0107,Directivo/a
+C3_0108,Otro
+C3_0108,Docente
+C3_0108,Supervisor/a
+C3_0109,Docente
+C3_0109,Supervisor/a
+C3_0110,Supervisor/a
+C3_0111,Referente TIC
+C3_0111,Directivo/a
+C3_0112,Directivo/a
+C3_0112,Otro
+C3_0113,Docente
+C3_0113,Directivo/a
+C3_0114,Directivo/a
+C3_0115,Otro
+C3_0116,Supervisor/a
+C3_0117,Supervisor/a
+C3_0118,Docente
+C3_0118,Referente TIC
+C3_0119,Directivo/a
+C3_0119,Docente
+C3_0119,Referente TIC
+C3_0120,Referente TIC
+C3_0120,Otro

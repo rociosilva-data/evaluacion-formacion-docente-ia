@@ -1,0 +1,122 @@
+﻿id_respuesta,cohorte,texto,tematica,ya_seleccionada,agrega_seleccion
+C1_0001,1,Nada,,False,False
+C1_0004,1,Me interesa la evaluación y planificación.,,False,False
+C1_0007,1,Quisiera más herramientas de inteligencia artificial.,,False,False
+C1_0010,1,Me interesa la evaluación y planificación.,,False,False
+C1_0013,1,Educación ambiental y reciclaje.,,False,False
+C1_0016,1,Me interesa la evaluación y planificación.,,False,False
+C1_0019,1,Inclusión y diversidad.,,False,False
+C1_0022,1,Nada,,False,False
+C1_0025,1,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,False,True
+C1_0028,1,Me interesa la evaluación y planificación.,,False,False
+C1_0031,1,Inclusión y diversidad.,,False,False
+C1_0034,1,Inclusión y diversidad.,,False,False
+C1_0037,1,Educación ambiental y reciclaje.,,False,False
+C1_0040,1,Quisiera más herramientas de inteligencia artificial.,,False,False
+C1_0043,1,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,True,False
+C1_0046,1,Me interesa la evaluación y planificación.,,False,False
+C1_0049,1,Quisiera más herramientas de inteligencia artificial.,,False,False
+C1_0052,1,Quisiera más herramientas de inteligencia artificial.,,False,False
+C1_0055,1,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,False,True
+C1_0058,1,Inclusión y diversidad.,,False,False
+C1_0061,1,Quisiera más herramientas de inteligencia artificial.,,False,False
+C1_0064,1,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,False,True
+C1_0067,1,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,True,False
+C1_0070,1,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,False,True
+C1_0073,1,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,True,False
+C1_0076,1,Inclusión y diversidad.,,False,False
+C1_0079,1,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,False,True
+C1_0082,1,Nada,,False,False
+C1_0085,1,Me interesa la evaluación y planificación.,,False,False
+C1_0088,1,Nada,,False,False
+C1_0091,1,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,False,True
+C1_0094,1,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,True,False
+C1_0097,1,Inclusión y diversidad.,,False,False
+C1_0100,1,Me interesa la evaluación y planificación.,,False,False
+C1_0103,1,Inclusión y diversidad.,,False,False
+C1_0106,1,Me interesa la evaluación y planificación.,,False,False
+C1_0109,1,Educación ambiental y reciclaje.,,False,False
+C1_0112,1,Quisiera más herramientas de inteligencia artificial.,,False,False
+C1_0115,1,Nada,,False,False
+C1_0118,1,Quisiera más herramientas de inteligencia artificial.,,False,False
+C1_0121,1,Me interesa la evaluación y planificación.,,False,False
+C1_0124,1,Quisiera más herramientas de inteligencia artificial.,,False,False
+C1_0127,1,Educación ambiental y reciclaje.,,False,False
+C1_0130,1,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,True,False
+C1_0133,1,Nada,,False,False
+C1_0136,1,Educación ambiental y reciclaje.,,False,False
+C1_0139,1,Quisiera más herramientas de inteligencia artificial.,,False,False
+C2_0001,2,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,False,True
+C2_0004,2,Inclusión y diversidad.,,False,False
+C2_0007,2,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,False,True
+C2_0010,2,Me interesa la evaluación y planificación.,,False,False
+C2_0013,2,Educación ambiental y reciclaje.,,False,False
+C2_0016,2,Inclusión y diversidad.,,False,False
+C2_0019,2,Inclusión y diversidad.,,False,False
+C2_0022,2,Educación ambiental y reciclaje.,,False,False
+C2_0025,2,Me interesa la evaluación y planificación.,,False,False
+C2_0028,2,Quisiera más herramientas de inteligencia artificial.,,False,False
+C2_0031,2,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,False,True
+C2_0034,2,Quisiera más herramientas de inteligencia artificial.,,False,False
+C2_0037,2,Educación ambiental y reciclaje.,,False,False
+C2_0040,2,Nada,,False,False
+C2_0043,2,Quisiera más herramientas de inteligencia artificial.,,False,False
+C2_0046,2,Me interesa la evaluación y planificación.,,False,False
+C2_0049,2,Inclusión y diversidad.,,False,False
+C2_0052,2,Quisiera más herramientas de inteligencia artificial.,,False,False
+C2_0055,2,Inclusión y diversidad.,,False,False
+C2_0058,2,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,False,True
+C2_0061,2,Nada,,False,False
+C2_0064,2,Inclusión y diversidad.,,False,False
+C2_0067,2,Me interesa la evaluación y planificación.,,False,False
+C2_0070,2,Educación ambiental y reciclaje.,,False,False
+C2_0073,2,Me interesa la evaluación y planificación.,,False,False
+C2_0076,2,Nada,,False,False
+C2_0079,2,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,False,True
+C2_0082,2,Quisiera más herramientas de inteligencia artificial.,,False,False
+C2_0085,2,Educación ambiental y reciclaje.,,False,False
+C2_0088,2,Educación ambiental y reciclaje.,,False,False
+C2_0091,2,Educación ambiental y reciclaje.,,False,False
+C2_0094,2,Me interesa la evaluación y planificación.,,False,False
+C2_0097,2,Quisiera más herramientas de inteligencia artificial.,,False,False
+C2_0100,2,Educación ambiental y reciclaje.,,False,False
+C3_0001,3,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,False,True
+C3_0004,3,Nada,,False,False
+C3_0007,3,Quisiera más herramientas de inteligencia artificial.,,False,False
+C3_0010,3,Quisiera más herramientas de inteligencia artificial.,,False,False
+C3_0013,3,Me interesa la evaluación y planificación.,,False,False
+C3_0016,3,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,False,True
+C3_0019,3,Me interesa la evaluación y planificación.,,False,False
+C3_0022,3,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,True,False
+C3_0025,3,Me interesa la evaluación y planificación.,,False,False
+C3_0028,3,Inclusión y diversidad.,,False,False
+C3_0031,3,Inclusión y diversidad.,,False,False
+C3_0034,3,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,True,False
+C3_0037,3,Quisiera más herramientas de inteligencia artificial.,,False,False
+C3_0040,3,Nada,,False,False
+C3_0043,3,Inclusión y diversidad.,,False,False
+C3_0046,3,Me interesa la evaluación y planificación.,,False,False
+C3_0049,3,Inclusión y diversidad.,,False,False
+C3_0052,3,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,False,True
+C3_0055,3,Inclusión y diversidad.,,False,False
+C3_0058,3,Me interesa la evaluación y planificación.,,False,False
+C3_0061,3,Estrategias de enseñanza para el nivel secundario.,Temáticas vinculadas a las prácticas de enseñanza.,False,True
+C3_0064,3,Quisiera más herramientas de inteligencia artificial.,,False,False
+C3_0067,3,Me interesa la evaluación y planificación.,,False,False
+C3_0070,3,Quisiera más herramientas de inteligencia artificial.,,False,False
+C3_0073,3,Educación ambiental y reciclaje.,,False,False
+C3_0076,3,Inclusión y diversidad.,,False,False
+C3_0079,3,Nada,,False,False
+C3_0082,3,Me interesa la evaluación y planificación.,,False,False
+C3_0085,3,Inclusión y diversidad.,,False,False
+C3_0088,3,Inclusión y diversidad.,,False,False
+C3_0091,3,Nada,,False,False
+C3_0094,3,Quisiera más herramientas de inteligencia artificial.,,False,False
+C3_0097,3,Educación ambiental y reciclaje.,,False,False
+C3_0100,3,Nada,,False,False
+C3_0103,3,Educación ambiental y reciclaje.,,False,False
+C3_0106,3,Quisiera más herramientas de inteligencia artificial.,,False,False
+C3_0109,3,Inclusión y diversidad.,,False,False
+C3_0112,3,Quisiera más herramientas de inteligencia artificial.,,False,False
+C3_0115,3,Educación ambiental y reciclaje.,,False,False
+C3_0118,3,Educación ambiental y reciclaje.,,False,False

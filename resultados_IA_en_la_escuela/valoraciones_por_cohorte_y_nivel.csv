@@ -1,0 +1,148 @@
+﻿cohorte,nivel,dimension,Nada de acuerdo,Poco de acuerdo,De acuerdo,Totalmente de acuerdo,n
+1,Educación Especial,campus,2.86,28.57,25.71,42.86,35
+1,Educación Especial,consignas,5.71,11.43,25.71,57.14,35
+1,Educación Especial,contenidos,8.57,5.71,34.29,51.43,35
+1,Educación Especial,modalidad_virtual,5.71,20.0,31.43,42.86,35
+1,Educación Especial,organizacion,5.71,5.71,28.57,60.0,35
+1,Educación Especial,recomendacion,0.0,8.57,45.71,45.71,35
+1,Educación Especial,reflexion,14.29,20.0,31.43,34.29,35
+1,Educación Inicial,campus,9.62,11.54,26.92,51.92,52
+1,Educación Inicial,consignas,5.77,15.38,26.92,51.92,52
+1,Educación Inicial,contenidos,9.62,5.77,40.38,44.23,52
+1,Educación Inicial,modalidad_virtual,5.77,17.31,34.62,42.31,52
+1,Educación Inicial,organizacion,9.62,11.54,30.77,48.08,52
+1,Educación Inicial,recomendacion,7.69,5.77,38.46,48.08,52
+1,Educación Inicial,reflexion,5.77,9.62,46.15,38.46,52
+1,Educación Primaria,campus,10.0,20.0,32.5,37.5,40
+1,Educación Primaria,consignas,0.0,10.0,37.5,52.5,40
+1,Educación Primaria,contenidos,7.5,2.5,47.5,42.5,40
+1,Educación Primaria,modalidad_virtual,2.5,2.5,42.5,52.5,40
+1,Educación Primaria,organizacion,0.0,12.5,35.0,52.5,40
+1,Educación Primaria,recomendacion,5.0,5.0,45.0,45.0,40
+1,Educación Primaria,reflexion,5.0,7.5,60.0,27.5,40
+1,Educación Secundaria,campus,5.13,15.38,35.9,43.59,39
+1,Educación Secundaria,consignas,7.69,5.13,33.33,53.85,39
+1,Educación Secundaria,contenidos,10.26,5.13,35.9,48.72,39
+1,Educación Secundaria,modalidad_virtual,0.0,10.26,38.46,51.28,39
+1,Educación Secundaria,organizacion,2.56,15.38,41.03,41.03,39
+1,Educación Secundaria,recomendacion,7.69,7.69,35.9,48.72,39
+1,Educación Secundaria,reflexion,10.26,12.82,51.28,25.64,39
+1,Educación Superior,campus,4.26,19.15,29.79,46.81,47
+1,Educación Superior,consignas,4.26,2.13,25.53,68.09,47
+1,Educación Superior,contenidos,4.26,2.13,51.06,42.55,47
+1,Educación Superior,modalidad_virtual,4.26,6.38,51.06,38.3,47
+1,Educación Superior,organizacion,2.13,17.02,36.17,44.68,47
+1,Educación Superior,recomendacion,8.51,8.51,31.91,51.06,47
+1,Educación Superior,reflexion,6.38,12.77,46.81,34.04,47
+1,Educación Técnica,campus,0.0,21.05,21.05,57.89,38
+1,Educación Técnica,consignas,5.26,7.89,47.37,39.47,38
+1,Educación Técnica,contenidos,10.53,5.26,39.47,44.74,38
+1,Educación Técnica,modalidad_virtual,0.0,23.68,36.84,39.47,38
+1,Educación Técnica,organizacion,2.63,10.53,28.95,57.89,38
+1,Educación Técnica,recomendacion,0.0,5.26,36.84,57.89,38
+1,Educación Técnica,reflexion,2.63,18.42,36.84,42.11,38
+1,Educación de Jóvenes y Adultos/as,campus,2.94,20.59,38.24,38.24,34
+1,Educación de Jóvenes y Adultos/as,consignas,11.76,8.82,35.29,44.12,34
+1,Educación de Jóvenes y Adultos/as,contenidos,8.82,8.82,38.24,44.12,34
+1,Educación de Jóvenes y Adultos/as,modalidad_virtual,0.0,11.76,32.35,55.88,34
+1,Educación de Jóvenes y Adultos/as,organizacion,5.88,14.71,38.24,41.18,34
+1,Educación de Jóvenes y Adultos/as,recomendacion,8.82,5.88,35.29,50.0,34
+1,Educación de Jóvenes y Adultos/as,reflexion,11.76,8.82,41.18,38.24,34
+2,Educación Especial,campus,7.5,5.0,35.0,52.5,40
+2,Educación Especial,consignas,2.5,15.0,27.5,55.0,40
+2,Educación Especial,contenidos,7.5,7.5,30.0,55.0,40
+2,Educación Especial,modalidad_virtual,5.0,10.0,45.0,40.0,40
+2,Educación Especial,organizacion,10.0,12.5,37.5,40.0,40
+2,Educación Especial,recomendacion,7.5,20.0,20.0,52.5,40
+2,Educación Especial,reflexion,5.0,15.0,27.5,52.5,40
+2,Educación Inicial,campus,9.52,4.76,33.33,52.38,21
+2,Educación Inicial,consignas,0.0,4.76,28.57,66.67,21
+2,Educación Inicial,contenidos,0.0,4.76,47.62,47.62,21
+2,Educación Inicial,modalidad_virtual,14.29,14.29,38.1,33.33,21
+2,Educación Inicial,organizacion,9.52,14.29,47.62,28.57,21
+2,Educación Inicial,recomendacion,14.29,19.05,23.81,42.86,21
+2,Educación Inicial,reflexion,9.52,19.05,33.33,38.1,21
+2,Educación Primaria,campus,4.35,4.35,39.13,52.17,23
+2,Educación Primaria,consignas,8.7,4.35,13.04,73.91,23
+2,Educación Primaria,contenidos,0.0,4.35,30.43,65.22,23
+2,Educación Primaria,modalidad_virtual,4.35,4.35,39.13,52.17,23
+2,Educación Primaria,organizacion,4.35,13.04,34.78,47.83,23
+2,Educación Primaria,recomendacion,4.35,13.04,30.43,52.17,23
+2,Educación Primaria,reflexion,4.35,26.09,30.43,39.13,23
+2,Educación Secundaria,campus,7.41,3.7,33.33,55.56,27
+2,Educación Secundaria,consignas,3.7,3.7,25.93,66.67,27
+2,Educación Secundaria,contenidos,7.41,7.41,44.44,40.74,27
+2,Educación Secundaria,modalidad_virtual,0.0,7.41,33.33,59.26,27
+2,Educación Secundaria,organizacion,7.41,0.0,48.15,44.44,27
+2,Educación Secundaria,recomendacion,3.7,14.81,37.04,44.44,27
+2,Educación Secundaria,reflexion,3.7,22.22,37.04,37.04,27
+2,Educación Superior,campus,3.45,6.9,41.38,48.28,29
+2,Educación Superior,consignas,3.45,13.79,17.24,65.52,29
+2,Educación Superior,contenidos,3.45,10.34,34.48,51.72,29
+2,Educación Superior,modalidad_virtual,3.45,6.9,34.48,55.17,29
+2,Educación Superior,organizacion,3.45,17.24,31.03,48.28,29
+2,Educación Superior,recomendacion,3.45,24.14,31.03,41.38,29
+2,Educación Superior,reflexion,13.79,10.34,34.48,41.38,29
+2,Educación Técnica,campus,6.67,6.67,36.67,50.0,30
+2,Educación Técnica,consignas,3.33,10.0,23.33,63.33,30
+2,Educación Técnica,contenidos,10.0,16.67,30.0,43.33,30
+2,Educación Técnica,modalidad_virtual,6.67,0.0,43.33,50.0,30
+2,Educación Técnica,organizacion,0.0,23.33,50.0,26.67,30
+2,Educación Técnica,recomendacion,6.67,10.0,36.67,46.67,30
+2,Educación Técnica,reflexion,10.0,16.67,36.67,36.67,30
+2,Educación de Jóvenes y Adultos/as,campus,6.45,0.0,38.71,54.84,31
+2,Educación de Jóvenes y Adultos/as,consignas,3.23,3.23,19.35,74.19,31
+2,Educación de Jóvenes y Adultos/as,contenidos,6.45,12.9,32.26,48.39,31
+2,Educación de Jóvenes y Adultos/as,modalidad_virtual,3.23,6.45,48.39,41.94,31
+2,Educación de Jóvenes y Adultos/as,organizacion,6.45,16.13,45.16,32.26,31
+2,Educación de Jóvenes y Adultos/as,recomendacion,9.68,12.9,38.71,38.71,31
+2,Educación de Jóvenes y Adultos/as,reflexion,12.9,9.68,41.94,35.48,31
+3,Educación Especial,campus,0.0,18.42,44.74,36.84,38
+3,Educación Especial,consignas,2.63,2.63,52.63,42.11,38
+3,Educación Especial,contenidos,0.0,7.89,34.21,57.89,38
+3,Educación Especial,modalidad_virtual,2.63,7.89,31.58,57.89,38
+3,Educación Especial,organizacion,2.63,7.89,31.58,57.89,38
+3,Educación Especial,recomendacion,5.26,21.05,34.21,39.47,38
+3,Educación Especial,reflexion,13.16,10.53,50.0,26.32,38
+3,Educación Inicial,campus,6.67,13.33,50.0,30.0,30
+3,Educación Inicial,consignas,3.33,6.67,36.67,53.33,30
+3,Educación Inicial,contenidos,3.33,6.67,30.0,60.0,30
+3,Educación Inicial,modalidad_virtual,10.0,6.67,30.0,53.33,30
+3,Educación Inicial,organizacion,0.0,3.33,36.67,60.0,30
+3,Educación Inicial,recomendacion,0.0,13.33,36.67,50.0,30
+3,Educación Inicial,reflexion,16.67,10.0,40.0,33.33,30
+3,Educación Primaria,campus,0.0,16.67,53.33,30.0,30
+3,Educación Primaria,consignas,3.33,10.0,40.0,46.67,30
+3,Educación Primaria,contenidos,3.33,10.0,53.33,33.33,30
+3,Educación Primaria,modalidad_virtual,6.67,3.33,36.67,53.33,30
+3,Educación Primaria,organizacion,0.0,10.0,23.33,66.67,30
+3,Educación Primaria,recomendacion,3.33,6.67,50.0,40.0,30
+3,Educación Primaria,reflexion,13.33,20.0,33.33,33.33,30
+3,Educación Secundaria,campus,5.45,10.91,45.45,38.18,55
+3,Educación Secundaria,consignas,1.82,9.09,41.82,47.27,55
+3,Educación Secundaria,contenidos,3.64,10.91,38.18,47.27,55
+3,Educación Secundaria,modalidad_virtual,5.45,10.91,25.45,58.18,55
+3,Educación Secundaria,organizacion,0.0,9.09,27.27,63.64,55
+3,Educación Secundaria,recomendacion,5.45,9.09,36.36,49.09,55
+3,Educación Secundaria,reflexion,7.27,18.18,45.45,29.09,55
+3,Educación Superior,campus,6.98,13.95,53.49,25.58,43
+3,Educación Superior,consignas,0.0,4.65,51.16,44.19,43
+3,Educación Superior,contenidos,6.98,9.3,30.23,53.49,43
+3,Educación Superior,modalidad_virtual,2.33,6.98,23.26,67.44,43
+3,Educación Superior,organizacion,0.0,9.3,30.23,60.47,43
+3,Educación Superior,recomendacion,2.33,18.6,37.21,41.86,43
+3,Educación Superior,reflexion,9.3,18.6,30.23,41.86,43
+3,Educación Técnica,campus,3.7,18.52,33.33,44.44,27
+3,Educación Técnica,consignas,0.0,7.41,37.04,55.56,27
+3,Educación Técnica,contenidos,3.7,11.11,44.44,40.74,27
+3,Educación Técnica,modalidad_virtual,0.0,11.11,33.33,55.56,27
+3,Educación Técnica,organizacion,3.7,11.11,25.93,59.26,27
+3,Educación Técnica,recomendacion,7.41,7.41,37.04,48.15,27
+3,Educación Técnica,reflexion,7.41,11.11,48.15,33.33,27
+3,Educación de Jóvenes y Adultos/as,campus,5.56,13.89,44.44,36.11,36
+3,Educación de Jóvenes y Adultos/as,consignas,2.78,5.56,47.22,44.44,36
+3,Educación de Jóvenes y Adultos/as,contenidos,5.56,11.11,25.0,58.33,36
+3,Educación de Jóvenes y Adultos/as,modalidad_virtual,5.56,22.22,38.89,33.33,36
+3,Educación de Jóvenes y Adultos/as,organizacion,0.0,5.56,36.11,58.33,36
+3,Educación de Jóvenes y Adultos/as,recomendacion,5.56,11.11,41.67,41.67,36
+3,Educación de Jóvenes y Adultos/as,reflexion,8.33,11.11,41.67,38.89,36

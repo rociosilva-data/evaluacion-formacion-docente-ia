@@ -1,0 +1,106 @@
+﻿cohorte,rol,dimension,Nada de acuerdo,Poco de acuerdo,De acuerdo,Totalmente de acuerdo,n
+1,Directivo/a,campus,0.0,21.05,31.58,47.37,57
+1,Directivo/a,consignas,7.02,10.53,26.32,56.14,57
+1,Directivo/a,contenidos,8.77,5.26,45.61,40.35,57
+1,Directivo/a,modalidad_virtual,0.0,12.28,33.33,54.39,57
+1,Directivo/a,organizacion,1.75,12.28,42.11,43.86,57
+1,Directivo/a,recomendacion,7.02,5.26,35.09,52.63,57
+1,Directivo/a,reflexion,10.53,12.28,47.37,29.82,57
+1,Docente,campus,1.82,27.27,32.73,38.18,55
+1,Docente,consignas,0.0,10.91,45.45,43.64,55
+1,Docente,contenidos,3.64,3.64,50.91,41.82,55
+1,Docente,modalidad_virtual,3.64,7.27,41.82,47.27,55
+1,Docente,organizacion,3.64,10.91,25.45,60.0,55
+1,Docente,recomendacion,9.09,5.45,40.0,45.45,55
+1,Docente,reflexion,10.91,10.91,36.36,41.82,55
+1,Otro,campus,6.35,12.7,34.92,46.03,63
+1,Otro,consignas,6.35,11.11,36.51,46.03,63
+1,Otro,contenidos,7.94,6.35,50.79,34.92,63
+1,Otro,modalidad_virtual,3.17,17.46,39.68,39.68,63
+1,Otro,organizacion,4.76,19.05,25.4,50.79,63
+1,Otro,recomendacion,6.35,12.7,31.75,49.21,63
+1,Otro,reflexion,7.94,12.7,50.79,28.57,63
+1,Referente TIC,campus,1.89,20.75,32.08,45.28,53
+1,Referente TIC,consignas,7.55,7.55,39.62,45.28,53
+1,Referente TIC,contenidos,3.77,7.55,35.85,52.83,53
+1,Referente TIC,modalidad_virtual,3.77,5.66,41.51,49.06,53
+1,Referente TIC,organizacion,1.89,11.32,35.85,50.94,53
+1,Referente TIC,recomendacion,3.77,15.09,33.96,47.17,53
+1,Referente TIC,reflexion,7.55,18.87,41.51,32.08,53
+1,Supervisor/a,campus,3.77,22.64,32.08,41.51,53
+1,Supervisor/a,consignas,7.55,9.43,43.4,39.62,53
+1,Supervisor/a,contenidos,11.32,7.55,35.85,45.28,53
+1,Supervisor/a,modalidad_virtual,0.0,13.21,35.85,50.94,53
+1,Supervisor/a,organizacion,3.77,9.43,35.85,50.94,53
+1,Supervisor/a,recomendacion,7.55,7.55,35.85,49.06,53
+1,Supervisor/a,reflexion,15.09,13.21,41.51,30.19,53
+2,Directivo/a,campus,5.41,8.11,37.84,48.65,37
+2,Directivo/a,consignas,0.0,13.51,21.62,64.86,37
+2,Directivo/a,contenidos,5.41,16.22,32.43,45.95,37
+2,Directivo/a,modalidad_virtual,0.0,5.41,40.54,54.05,37
+2,Directivo/a,organizacion,10.81,2.7,56.76,29.73,37
+2,Directivo/a,recomendacion,8.11,16.22,32.43,43.24,37
+2,Directivo/a,reflexion,13.51,10.81,32.43,43.24,37
+2,Docente,campus,4.76,4.76,40.48,50.0,42
+2,Docente,consignas,2.38,16.67,23.81,57.14,42
+2,Docente,contenidos,7.14,4.76,35.71,52.38,42
+2,Docente,modalidad_virtual,7.14,7.14,38.1,47.62,42
+2,Docente,organizacion,7.14,11.9,35.71,45.24,42
+2,Docente,recomendacion,7.14,19.05,35.71,38.1,42
+2,Docente,reflexion,4.76,14.29,30.95,50.0,42
+2,Otro,campus,2.33,6.98,41.86,48.84,43
+2,Otro,consignas,4.65,4.65,23.26,67.44,43
+2,Otro,contenidos,2.33,4.65,37.21,55.81,43
+2,Otro,modalidad_virtual,9.3,6.98,41.86,41.86,43
+2,Otro,organizacion,6.98,11.63,37.21,44.19,43
+2,Otro,recomendacion,6.98,13.95,30.23,48.84,43
+2,Otro,reflexion,9.3,25.58,30.23,34.88,43
+2,Referente TIC,campus,2.27,6.82,34.09,56.82,44
+2,Referente TIC,consignas,4.55,9.09,27.27,59.09,44
+2,Referente TIC,contenidos,11.36,11.36,27.27,50.0,44
+2,Referente TIC,modalidad_virtual,2.27,4.55,47.73,45.45,44
+2,Referente TIC,organizacion,4.55,13.64,40.91,40.91,44
+2,Referente TIC,recomendacion,2.27,18.18,38.64,40.91,44
+2,Referente TIC,reflexion,11.36,20.45,31.82,36.36,44
+2,Supervisor/a,campus,4.88,7.32,41.46,46.34,41
+2,Supervisor/a,consignas,2.44,9.76,21.95,65.85,41
+2,Supervisor/a,contenidos,9.76,9.76,29.27,51.22,41
+2,Supervisor/a,modalidad_virtual,2.44,7.32,34.15,56.1,41
+2,Supervisor/a,organizacion,2.44,17.07,39.02,41.46,41
+2,Supervisor/a,recomendacion,7.32,14.63,31.71,46.34,41
+2,Supervisor/a,reflexion,4.88,19.51,31.71,43.9,41
+3,Directivo/a,campus,1.92,13.46,38.46,46.15,52
+3,Directivo/a,consignas,1.92,5.77,40.38,51.92,52
+3,Directivo/a,contenidos,0.0,3.85,36.54,59.62,52
+3,Directivo/a,modalidad_virtual,0.0,11.54,40.38,48.08,52
+3,Directivo/a,organizacion,0.0,9.62,25.0,65.38,52
+3,Directivo/a,recomendacion,3.85,11.54,28.85,55.77,52
+3,Directivo/a,reflexion,13.46,13.46,34.62,38.46,52
+3,Docente,campus,6.67,17.78,40.0,35.56,45
+3,Docente,consignas,2.22,6.67,33.33,57.78,45
+3,Docente,contenidos,2.22,6.67,35.56,55.56,45
+3,Docente,modalidad_virtual,6.67,17.78,26.67,48.89,45
+3,Docente,organizacion,2.22,8.89,28.89,60.0,45
+3,Docente,recomendacion,2.22,8.89,37.78,51.11,45
+3,Docente,reflexion,11.11,15.56,35.56,37.78,45
+3,Otro,campus,10.91,9.09,49.09,30.91,55
+3,Otro,consignas,3.64,7.27,43.64,45.45,55
+3,Otro,contenidos,3.64,18.18,34.55,43.64,55
+3,Otro,modalidad_virtual,5.45,5.45,29.09,60.0,55
+3,Otro,organizacion,1.82,9.09,27.27,61.82,55
+3,Otro,recomendacion,7.27,21.82,30.91,40.0,55
+3,Otro,reflexion,12.73,12.73,52.73,21.82,55
+3,Referente TIC,campus,4.08,14.29,44.9,36.73,49
+3,Referente TIC,consignas,0.0,12.24,38.78,48.98,49
+3,Referente TIC,contenidos,4.08,6.12,40.82,48.98,49
+3,Referente TIC,modalidad_virtual,6.12,10.2,28.57,55.1,49
+3,Referente TIC,organizacion,2.04,16.33,26.53,55.1,49
+3,Referente TIC,recomendacion,2.04,16.33,34.69,46.94,49
+3,Referente TIC,reflexion,8.16,10.2,55.1,26.53,49
+3,Supervisor/a,campus,0.0,12.5,57.5,30.0,40
+3,Supervisor/a,consignas,2.5,7.5,42.5,47.5,40
+3,Supervisor/a,contenidos,2.5,10.0,35.0,52.5,40
+3,Supervisor/a,modalidad_virtual,2.5,10.0,40.0,47.5,40
+3,Supervisor/a,organizacion,0.0,10.0,22.5,67.5,40
+3,Supervisor/a,recomendacion,2.5,10.0,47.5,40.0,40
+3,Supervisor/a,reflexion,15.0,20.0,37.5,27.5,40
